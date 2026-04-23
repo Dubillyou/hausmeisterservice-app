@@ -1,0 +1,181 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 3539 >>
+stream
+BT
+/F1 12 Tf
+50 780 Td
+14 TL
+(Protokoll PRT-2026-00002) Tj
+T*
+(Objekt: OBJ-0001 MFH Lindenstrasse 12) Tj
+T*
+(Status-Snapshot: completed) Tj
+T*
+(Ticket: TSK-2026-00002) Tj
+T*
+(Typ: ticket) Tj
+T*
+() Tj
+T*
+(task.id: e573aa94-7ee9-4b59-935f-7dbf011be326) Tj
+T*
+(task.dueAt: 2026-04-23T06:37:02.749Z) Tj
+T*
+(task.title: Treppenhauskontrolle) Tj
+T*
+(task.status: completed) Tj
+T*
+(task.taskType: control) Tj
+T*
+(task.areaLabel: ) Tj
+T*
+(task.plannedFor: 2026-04-23T06:37:02.749Z) Tj
+T*
+(task.sourceType: cleaning_plan) Tj
+T*
+(task.taskNumber: TSK-2026-00002) Tj
+T*
+(task.description: ) Tj
+T*
+(task.actualPerson.id: f047865a-7b9a-4bbf-9146-252baf7b902f) Tj
+T*
+(task.actualPerson.displayName: Max Objekt) Tj
+T*
+(task.assignedPerson.id: f047865a-7b9a-4bbf-9146-252baf7b902f) Tj
+T*
+(task.assignedPerson.displayName: Max Objekt) Tj
+T*
+(task.requiresReview: true) Tj
+T*
+(object.id: 4eba1e23-fd87-4686-96a4-61d09f275b46) Tj
+T*
+(object.name: MFH Lindenstrasse 12) Tj
+T*
+(object.type: Mehrfamilienhaus) Tj
+T*
+(object.address: Lindenstrasse 12, 10115 Berlin) Tj
+T*
+(object.objectNumber: OBJ-0001) Tj
+T*
+(photos[0].id: 1e61013a-2117-4c33-829e-ca5274ff9334) Tj
+T*
+(photos[0].fileName: proof-1.jpg) Tj
+T*
+(photos[0].createdAt: 2026-04-23T11:06:48.325Z) Tj
+T*
+(photos[0].photoKind: proof) Tj
+T*
+(photos[0].storageKey: objects/OBJ-0001/tasks/TSK-2026-00002/proof-1.jpg) Tj
+T*
+(photos[1].id: 8545f7b5-e8f9-4d0a-ac66-1f64fdefbbb5) Tj
+T*
+(photos[1].fileName: proof-2.jpg) Tj
+T*
+(photos[1].createdAt: 2026-04-23T11:06:48.325Z) Tj
+T*
+(photos[1].photoKind: proof) Tj
+T*
+(photos[1].storageKey: objects/OBJ-0001/tasks/TSK-2026-00002/proof-2.jpg) Tj
+T*
+(trigger: submission_approved) Tj
+T*
+(comments[0].id: 6f36eab4-f468-489a-8c73-33ed715b0c30) Tj
+T*
+(comments[0].role: issue_comment) Tj
+T*
+(comments[0].text: Schmutz und Werbeflyer im Eingangsbereich festgestellt.) Tj
+T*
+(comments[0].createdAt: 2026-04-23T11:06:48.325Z) Tj
+T*
+(validation.reviewStatus: approved) Tj
+T*
+(validation.reviewComment: Sprint-3 Freigabe erfolgreich.) Tj
+T*
+(validation.validationPassed: true) Tj
+T*
+(generatedAt: 2026-04-23T11:07:25.946Z) Tj
+T*
+(submissions[0].id: 6e4dbcce-475d-4cf5-8263-ca91cdf636be) Tj
+T*
+(submissions[0].comment: Bitte pruefen. Auffaelligkeiten wurden dokumentiert.) Tj
+T*
+(submissions[0].reviewedAt: 2026-04-23T11:07:25.917Z) Tj
+T*
+(submissions[0].submittedAt: 2026-04-23T11:06:48.330Z) Tj
+T*
+(submissions[0].reviewStatus: approved) Tj
+T*
+(submissions[0].submissionType: review_request) Tj
+T*
+(statusHistory[0].comment: ) Tj
+T*
+(statusHistory[0].toStatus: open) Tj
+T*
+(statusHistory[0].createdAt: 2026-04-23T11:06:48.321Z) Tj
+T*
+(statusHistory[0].fromStatus: ) Tj
+T*
+(statusHistory[0].reasonCode: seed.task.created) Tj
+T*
+(statusHistory[1].comment: ) Tj
+T*
+(statusHistory[1].toStatus: in_progress) Tj
+T*
+(statusHistory[1].createdAt: 2026-04-23T11:06:48.321Z) Tj
+T*
+(statusHistory[1].fromStatus: open) Tj
+T*
+(statusHistory[1].reasonCode: seed.task.started) Tj
+T*
+(statusHistory[2].comment: ) Tj
+T*
+(statusHistory[2].toStatus: submitted_for_review) Tj
+T*
+(statusHistory[2].createdAt: 2026-04-23T11:06:48.321Z) Tj
+T*
+(statusHistory[2].fromStatus: in_progress) Tj
+T*
+(statusHistory[2].reasonCode: seed.task.submitted) Tj
+T*
+(statusHistory[3].comment: ) Tj
+T*
+(statusHistory[3].toStatus: completed) Tj
+T*
+(statusHistory[3].createdAt: 2026-04-23T11:07:25.926Z) Tj
+T*
+(statusHistory[3].fromStatus: submitted_for_review) Tj
+T*
+(statusHistory[3].reasonCode: task.review_approved) Tj
+T*
+(checklistResponses.issues_found: true) Tj
+T*
+(checklistResponses.stairs_clean: true) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3902
+%%EOF

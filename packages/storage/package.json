@@ -1,0 +1,12 @@
+{
+  "name": "@hausmeisterservice/storage",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "echo \"storage lint placeholder\"",
+    "test": "echo \"storage tests placeholder\""
+  }
+}

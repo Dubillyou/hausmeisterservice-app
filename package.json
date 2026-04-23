@@ -1,0 +1,25 @@
+{
+  "name": "hausmeisterservice-mvp",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.8.0",
+  "pnpm": {
+    "overrides": {
+      "@types/react": "19.2.14",
+      "@types/react-dom": "19.2.3"
+    }
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @hausmeisterservice/api --filter @hausmeisterservice/web dev",
+    "dev:api": "pnpm --filter @hausmeisterservice/api dev",
+    "dev:web": "pnpm --filter @hausmeisterservice/web dev",
+    "dev:mobile": "pnpm --filter @hausmeisterservice/mobile dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "db:generate": "pnpm --filter @hausmeisterservice/database db:generate",
+    "db:migrate": "pnpm --filter @hausmeisterservice/database db:migrate",
+    "db:deploy": "pnpm --filter @hausmeisterservice/database db:deploy",
+    "db:seed": "pnpm --filter @hausmeisterservice/database db:seed"
+  }
+}

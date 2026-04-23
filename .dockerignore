@@ -1,0 +1,13 @@
+.git
+.next
+dist
+coverage
+.turbo
+node_modules
+apps/*/node_modules
+packages/*/node_modules
+apps/mobile/.expo
+apps/mobile/.next
+apps/api/.local-storage
+**/*.log
+**/.DS_Store

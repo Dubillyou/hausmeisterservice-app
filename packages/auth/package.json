@@ -1,0 +1,12 @@
+{
+  "name": "@hausmeisterservice/auth",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "echo \"auth lint placeholder\"",
+    "test": "echo \"auth tests placeholder\""
+  }
+}

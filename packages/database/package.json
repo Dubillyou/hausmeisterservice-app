@@ -1,0 +1,22 @@
+{
+  "name": "@hausmeisterservice/database",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "echo \"database lint placeholder\"",
+    "test": "echo \"database tests placeholder\"",
+    "db:generate": "prisma generate --schema ../../db/prisma/schema.prisma",
+    "db:migrate": "prisma migrate dev --schema ../../db/prisma/schema.prisma",
+    "db:deploy": "prisma migrate deploy --schema ../../db/prisma/schema.prisma",
+    "db:seed": "node ../../db/prisma/seeds/seed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0"
+  },
+  "devDependencies": {
+    "prisma": "^5.22.0"
+  }
+}

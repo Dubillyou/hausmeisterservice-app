@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@hausmeisterservice/types": ["packages/types/src"],
+      "@hausmeisterservice/validation": ["packages/validation/src"],
+      "@hausmeisterservice/utils": ["packages/utils/src"],
+      "@hausmeisterservice/auth": ["packages/auth/src"],
+      "@hausmeisterservice/storage": ["packages/storage/src"],
+      "@hausmeisterservice/pdf": ["packages/pdf/src"],
+      "@hausmeisterservice/calendar": ["packages/calendar/src"],
+      "@hausmeisterservice/database": ["packages/database/src"]
+    }
+  }
+}

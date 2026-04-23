@@ -1,0 +1,23 @@
+{
+  "name": "@hausmeisterservice/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "lint": "echo \"mobile lint placeholder\"",
+    "test": "echo \"mobile tests placeholder\""
+  },
+  "dependencies": {
+    "@hausmeisterservice/types": "workspace:*",
+    "expo": "^52.0.20",
+    "expo-router": "^4.0.17",
+    "react": "^18.3.1",
+    "react-native": "^0.76.5"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "typescript": "^5.7.2"
+  }
+}
